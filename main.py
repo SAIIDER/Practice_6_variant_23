@@ -197,7 +197,7 @@ def main():
             else:
                 arr = functions_menu(arr)
         elif choice == "5":
-            print("Выход.")
+            print("Выход")
             break
         else:
             print("Нет такого пункта.")
